@@ -58,6 +58,7 @@ app.MapDelete("/api/products/{id}", async (int id, AppDbContext db) =>
     return Results.NoContent();
 });
 
+//adding test data
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
